@@ -72,7 +72,7 @@ public class FartHandler {
     }
 
     private static void playFartSound(Player player, Location l) {
-        if (fartSoundNameCustom != null && ResourcePackListener.hasResourcePack(player.getUniqueId())) {
+        if (fartSoundNameCustom != null && ResourcePackListener.hasResourcePack(player)) {
             // use custom sound from resource pack
             player.playSound(l, fartSoundNameCustom, SoundCategory.PLAYERS, (float) fartVolumeCustom, (float) fartPitchCustom);
         } else {
