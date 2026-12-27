@@ -6,7 +6,10 @@ import org.bukkit.event.player.PlayerEvent;
 import org.bukkit.event.player.PlayerKickEvent;
 import org.bukkit.event.player.PlayerQuitEvent;
 import org.bukkit.event.player.PlayerResourcePackStatusEvent;
+import org.bukkit.entity.Player;
 
+import java.lang.reflect.InvocationTargetException;
+import java.lang.reflect.Method;
 import java.util.Set;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
@@ -14,8 +17,13 @@ import java.util.concurrent.ConcurrentHashMap;
 public class ResourcePackListener implements Listener {
     private static final Set<UUID> playersWithPack = ConcurrentHashMap.newKeySet();
 
-    public static boolean hasResourcePack(UUID playerId) {
-        return playersWithPack.contains(playerId);
+    public static boolean hasResourcePack(Player player) {
+        try {
+            Method hasResourcePack = player.getClass().getMethod("hasResourcePack");
+            return (boolean) hasResourcePack.invoke(player);
+        } catch (NoSuchMethodException | IllegalAccessException | InvocationTargetException exception) {
+            return playersWithPack.contains(player.getUniqueId());
+        }
     }
 
     @EventHandler
