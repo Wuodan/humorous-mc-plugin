@@ -23,7 +23,7 @@
 
 ## 🎵 Optional: Fart Sound Resource Pack
 
-For a realistic [fart sound](https://raw.githubusercontent.com/mfletcher2/humorous-mc-plugin/main/resource-pack/fartpack/assets/minecraft/sounds/farts/fart-83471.ogg), use the optional resource pack.
+For a realistic [fart sound](https://raw.githubusercontent.com/mfletcher2/humorous-mc-plugin/master/resource-pack/fartpack/assets/minecraft/sounds/farts/fart-83471.ogg), use the optional resource pack.
 
 ### 🛠️️ Server Properties
 
