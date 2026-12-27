@@ -18,10 +18,10 @@
         <maven.compiler.target>${java.version}</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <!-- dependency and plugins version -->
-        <maven-shade-plugin.version>3.5.1</maven-shade-plugin.version>
-        <spigot-api.version>1.21.5-R0.1-SNAPSHOT</spigot-api.version>
-        <bstats-bukkit.version>3.1.0</bstats-bukkit.version>
-        <annotations.version>26</annotations.version>
+        <maven-shade-plugin.version>3.6.2</maven-shade-plugin.version>
+        <spigot-api.version>26.4.1-R0.1-SNAPSHOT</spigot-api.version>
+        <bstats-bukkit.version>3.2.1</bstats-bukkit.version>
+        <annotations.version>26.1.0</annotations.version>
     </properties>
 
     <build>
@@ -83,7 +83,7 @@
         <dependency>
             <groupId>org.jetbrains</groupId>
             <artifactId>annotations</artifactId>
-            <version>${annotations.version}.0.2</version>
+            <version>${annotations.version}</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
